@@ -1,0 +1,118 @@
+
+LAB 6: CISCO EMBEDDED EVENT MANAGER
+Date: November 30, 2026
+Environment: Cisco Always-On Sandbox
+Device: PythonRouter
+EEM Version: 4.00
+
+
+1. PROPOSED EEM APPLET CONFIGURATION
+
+
+event manager applet LAB6_INTERFACE_DOWN
+ event syslog pattern "(LINK-3-UPDOWN|LINEPROTO-5-UPDOWN).*changed state to down"
+ action 1.0 syslog msg "LAB6_EEM_INTERFACE_DOWN detected"
+
+Deployment status: PROPOSED - NOT APPLIED
+
+
+2. INFRASTRUCTURE LIMITATIONS
+
+
+Device capability assessment confirmed:
+
+- EEM version 4.00 is available.
+- Syslog and interface event detectors are available.
+- Guestshell CLI commands are recognized.
+- IOx CAF service is not running.
+- IOx Manager is not running.
+- IOx feature is not enabled.
+- Application hosting is unavailable or unresponsive.
+- An existing remote syslog destination is configured.
+
+The FastAPI application listens on 127.0.0.1:8000
+and is not directly reachable from the remote router.
+
+No shared infrastructure configuration was modified.
+No interfaces were intentionally disrupted.
+
+
+3. DOCUMENTED FALLBACK ARCHITECTURE
+
+
+Cisco IOS XE interface-down event
+    
+EEM syslog event detection
+    
+Authorized external syslog collector
+    
+Python event processing and HTTP translation
+
+Authenticated FastAPI webhook
+
+The external collector would filter qualifying
+interface-down events, extract the original
+interface details, and construct a JSON payload.
+
+The collector would then submit an HTTP POST to
+the following endpoint:
+
+POST /eem/interface-down
+
+Required headers:
+
+Content-Type: application/json
+X-Webhook-Token: <TOKEN_FROM_SECURE_ENVIRONMENT>
+
+The token must not be hardcoded into the router
+configuration or committed to source control.
+
+The collector and remote delivery mechanism
+remain proposed and have not been deployed.
+
+
+4. LOCAL WEBHOOK VALIDATION
+
+
+Endpoint: /eem/interface-down
+
+Event pattern validation: 7/7 PASS
+
+Authentication test:
+Expected HTTP 401
+Observed HTTP 401
+Result: PASS
+
+Invalid payload test:
+Expected HTTP 422
+Observed HTTP 422
+Result: PASS
+
+Authenticated valid payload test:
+Expected HTTP 200
+Observed HTTP 200
+Result: PASS
+
+Event artifact: data/eem_event.json
+JSON validation: PASS
+Audit log validation: PASS
+
+The saved event is explicitly labeled as simulated.
+Live router-to-webhook delivery was not performed.
+
+
+5. DEPLOYMENT CONSIDERATIONS
+
+
+Production deployment requires:
+
+- An authorized configurable IOS XE environment.
+- A reachable and authorized syslog collector.
+- Secure HTTPS webhook communication.
+- Secure token storage and rotation.
+- Event correlation and duplicate-event handling.
+- Controlled end-to-end validation.
+
+The fallback preserves the event-driven automation
+design without introducing unauthorized changes
+to shared network infrastructure.

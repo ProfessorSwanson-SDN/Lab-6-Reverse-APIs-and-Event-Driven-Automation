@@ -6,9 +6,12 @@ uvicorn[standard]==0.24.0
 # HTTP client for external API calls
 requests==2.31.0
 httpx==0.25.0
+urllib3==2.8.0
 
 # Network device automation
 netmiko==4.2.0
+paramiko==5.1.0
+cryptography==50.0.2
 
 # Data validation and parsing
 pydantic==2.4.2
@@ -26,3 +29,8 @@ slowapi==0.1.8
 
 # Optional: Enhanced logging and monitoring
 structlog==23.1.0
+
+# NETCONF support and XML parsing
+# Versions validated with the isolated RSA_SHA2 helper
+ncclient==0.7.1
+xmltodict==1.0.4

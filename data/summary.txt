@@ -1,0 +1,124 @@
+LAB 6: REVERSE APIs AND EVENT-DRIVEN AUTOMATION
+Generated: 2026-11-30T19:43:31.562533+00:00
+
+==================================================
+1. JOKE ENDPOINT
+==================================================
+Endpoint: POST /joke
+External API: icanhazdadjoke
+Joke ID: KeqOmOZDYDd
+Joke: Why is it so windy inside an arena? All those fans.
+External API status: 200
+Artifact: data/joke.json
+Result: SUCCESS
+
+==================================================
+2. CARD ENDPOINT
+==================================================
+Endpoint: POST /card/draw
+External API: Deck of Cards API
+Card: 6 of HEARTS
+Card code: 6H
+Remaining cards: 51
+Artifact: data/card.json
+Result: SUCCESS
+
+==================================================
+3. NETWORK DEVICE ENDPOINT
+==================================================
+Endpoint: POST /device/command
+Protocol: SSH
+Library: Netmiko
+Command: show version
+SSH host key verification: Enabled
+Output length: 2496 characters
+Artifact: data/device_cmd.txt
+Result: SUCCESS
+
+==================================================
+4. RESTCONF ENDPOINT
+==================================================
+Endpoint: POST /restconf/system
+Protocol: HTTPS
+Data format: JSON
+Device hostname: PythonRouter
+Security: TLS certificate and fingerprint validation
+Artifact: data/restconf_system.json
+Result: SUCCESS
+
+==================================================
+5. NETCONF ENDPOINT
+==================================================
+Endpoint: POST /netconf/system
+Protocol: NETCONF over SSH
+Library: ncclient
+Data format: XML
+Device hostname: PythonRouter
+Security: SSH host key verification and RSA-SHA2
+Artifact: data/netconf_system.xml
+Result: SUCCESS
+
+==================================================
+6. EMBEDDED EVENT MANAGER (EEM)
+==================================================
+Endpoint: POST /eem/interface-down
+Source: PythonRouter
+Interface: Loopback56
+Event: interface_down
+Test type: Simulated local event
+Authentication validation: PASS
+Payload validation: PASS
+Event preservation: PASS
+
+Applet status: PROPOSED - NOT APPLIED
+Guestshell/IOx unavailable in tested environment.
+Alternative syslog collector architecture documented.
+Live router-to-webhook delivery not performed.
+
+Configuration: data/eem_config.txt
+Event artifact: data/eem_event.json
+
+==================================================
+7. RUNNING CONFIGURATION BACKUP
+==================================================
+Retrieval method: Netmiko over SSH
+Command: show running-config
+Original configuration lines: 265
+Original configuration size: 7988 bytes
+Original integrity verification: PASS
+Redacted configuration lines: 72
+Post-sanitization pattern scan: PASS
+Submission artifact: data/device_running_config.txt
+
+The original configuration is preserved privately
+outside the Git repository. The submission artifact
+is sanitized and is not intended for restoration.
+
+==================================================
+8. FINAL REGRESSION TESTING
+==================================================
+Status: PASS
+
+POST /joke             HTTP 200 - PASS
+POST /card/draw        HTTP 200 - PASS
+POST /device/command   HTTP 200 - PASS
+POST /restconf/system  HTTP 200 - PASS
+POST /netconf/system   HTTP 200 - PASS
+
+Total tests: 5
+Passed: 5
+Failed: 0
+Success rate: 100%
+
+RESTCONF and NETCONF hostname consistency: PASS
+Device hostname: PythonRouter
+
+All five mandatory endpoints successfully completed
+the final authenticated regression test.
+
+EEM receiver testing was conducted separately using
+simulated events. Live EEM deployment remains pending.
+
+==================================================
+END OF SUMMARY
+==================================================

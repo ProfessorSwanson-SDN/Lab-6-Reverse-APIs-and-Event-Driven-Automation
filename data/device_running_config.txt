@@ -1,0 +1,271 @@
+! LAB 6 - SANITIZED RUNNING CONFIGURATION
+! Retrieved from live Cisco IOS XE sandbox.
+! Sensitive configuration entries redacted.
+! Original preserved outside the Git repository.
+! Not intended for direct configuration restoration.
+!
+Building configuration...
+
+Current configuration : 7927 bytes
+!
+! Last configuration change at 18:32:54 UTC Mon Nov 30 2026 by damaineg
+!
+version 17.15
+service timestamps debug datetime msec
+service timestamps log datetime msec
+! [REDACTED: Credentials]
+platform qfp utilization monitor load 80
+platform sslvpn use-pd
+platform console virtual
+!
+hostname PythonRouter
+!
+boot-start-marker
+boot-end-marker
+!
+!
+vrf definition HOSTFILE_LAB
+ !
+ address-family ipv4
+ exit-address-family
+!
+vrf definition Mgmt-vrf
+ !
+ address-family ipv4
+ exit-address-family
+ !
+ address-family ipv6
+ exit-address-family
+!
+logging console warnings
+logging monitor informational
+aaa new-model
+!
+!
+aaa group server tacacs+ labtac
+ server name sandboxtacacs
+ ip tacacs source-interface GigabitEthernet1
+!
+aaa authentication login default group labtac local
+aaa authentication login netconf-authn group labtac local
+aaa authentication ppp default local
+aaa authorization exec default group labtac local if-authenticated 
+aaa authorization exec netconf-authz group labtac local 
+aaa authorization commands 1 default group labtac local if-authenticated 
+aaa authorization commands 15 default group labtac local if-authenticated 
+aaa authorization network default local 
+!
+!
+aaa session-id common
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+no ip domain lookup
+ip domain name lab.devnetsandbox.local
+!
+!
+!
+login on-success log
+!
+!
+subscriber templating
+!
+!
+!
+! [REDACTED: Cryptographic settings]
+ enrollment selfsigned
+ subject-name cn=IOS-Self-Signed-Certificate-2996086467
+ revocation-check none
+ rsakeypair TP-self-signed-2996086467
+ hash sha512
+!
+! [REDACTED: Cryptographic settings]
+ enrollment pkcs12
+ revocation-check crl
+ hash sha512
+!
+!
+! [REDACTED: Cryptographic settings]
+ certificate self-signed 01
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+  	quit
+! [REDACTED: Cryptographic settings]
+ certificate ca 01
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+! [REDACTED: Certificate data]
+  D697DF7F 28
+  	quit
+!
+!
+license udi pid C8000V sn 9P9QRI7SOVR
+memory free low-watermark processor 204144
+diagnostic bootup level minimal
+!
+!
+!
+! [REDACTED: Credentials]
+! [REDACTED: Credentials]
+!
+! [REDACTED: User accounts]
+! [REDACTED: User accounts]
+!
+redundancy
+!
+!
+!
+!
+!
+!
+!
+!
+bba-group pppoe BNG_BBA_GROUP
+ virtual-template 1
+ sessions per-mac limit 2
+!
+!
+!
+interface Loopback100
+! [REDACTED: IPv4 addresses]
+!
+interface GigabitEthernet1
+! [REDACTED: IPv4 addresses]
+ negotiation auto
+!
+interface GigabitEthernet2
+ no ip address
+ negotiation auto
+!
+interface GigabitEthernet2.100
+ encapsulation dot1Q 100
+ pppoe enable group BNG_BBA_GROUP
+!
+interface GigabitEthernet3
+ no ip address
+ negotiation auto
+!
+interface GigabitEthernet3.100
+ encapsulation dot1Q 100
+ pppoe enable group global
+ pppoe-client dial-pool-number 1
+!
+interface GigabitEthernet3.901
+ description HOSTFILE parser test
+ encapsulation dot1Q 901
+ vrf forwarding HOSTFILE_LAB
+! [REDACTED: IPv4 addresses]
+!
+interface Virtual-Template1
+ mtu 1492
+ ip unnumbered Loopback100
+ peer default ip address pool SUBSCRIBER_POOL
+ ppp authentication chap pap
+! [REDACTED: IPv4 addresses]
+!
+interface Dialer1
+ mtu 1492
+ ip address negotiated
+ encapsulation ppp
+ dialer pool 1
+ dialer idle-timeout 0
+ dialer-group 1
+ ppp chap hostname samer@ogero.lab
+! [REDACTED: Credentials]
+!
+! [REDACTED: IPv4 addresses]
+! [REDACTED: IPv4 addresses]
+ip forward-protocol nd
+ip forward-protocol udp
+!
+ip http server
+ip http authentication aaa login-authentication default
+ip http secure-server
+! [REDACTED: IPv4 addresses]
+ip ssh bulk-mode 131072
+!
+! [REDACTED: IPv4 addresses]
+dialer-list 1 protocol ip permit
+! [REDACTED: IPv4 addresses]
+tacacs server sandboxtacacs
+! [REDACTED: IPv4 addresses]
+! [REDACTED: Key declarations]
+!
+!
+!
+!
+control-plane
+!
+!
+line con 0
+ stopbits 1
+line aux 0
+line vty 0 4
+ transport input ssh
+!
+!
+!
+!
+!
+!
+!
+netconf-yang
+restconf
+yang-interfaces aaa authentication method-list netconf-authn
+yang-interfaces aaa authorization method-list netconf-authz
+end

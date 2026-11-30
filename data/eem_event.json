@@ -1,0 +1,6 @@
+{
+    "source": "PythonRouter",
+    "interface": "Loopback56",
+    "event": "interface_down",
+    "message": "Simulated LINEPROTO-5-UPDOWN event for local receiver testing"
+}
