@@ -1,0 +1,161 @@
+{
+    "Cisco-IOS-XE-device-hardware-oper:device-hardware-data": {
+        "device-hardware": {
+            "device-inventory": [
+                {
+                    "hw-type": "hw-type-emmc",
+                    "hw-dev-index": 0,
+                    "version": "V01",
+                    "part-number": "C9KV-UADP-8P",
+                    "serial-number": "98DVJUONW1X",
+                    "hw-description": "Catalyst 9000 UADP 8 Port Virtual Switch",
+                    "dev-name": "Switch 1",
+                    "field-replaceable": false,
+                    "hw-class": "hw-class-physical"
+                },
+                {
+                    "hw-type": "hw-type-chassis",
+                    "hw-dev-index": 1,
+                    "version": "V01",
+                    "part-number": "C9KV-UADP-8P",
+                    "serial-number": "98DVJUONW1X",
+                    "hw-description": "Catalyst 9000 UADP 8 Port Virtual Switch",
+                    "dev-name": "Switch 1",
+                    "field-replaceable": true,
+                    "hw-class": "hw-class-physical"
+                },
+                {
+                    "hw-type": "hw-type-dram",
+                    "hw-dev-index": 2,
+                    "version": "",
+                    "part-number": "",
+                    "serial-number": "",
+                    "hw-description": "Physical Memory",
+                    "dev-name": "Memory",
+                    "field-replaceable": false,
+                    "hw-class": "hw-class-physical"
+                },
+                {
+                    "hw-type": "hw-type-cpu",
+                    "hw-dev-index": 3,
+                    "version": " 6",
+                    "part-number": " GenuineIntel",
+                    "serial-number": "",
+                    "hw-description": " Intel(R) Xeon(R) Gold 6248R CPU @ 3.00",
+                    "dev-name": "CPU",
+                    "field-replaceable": false,
+                    "hw-class": "hw-class-physical"
+                }
+            ],
+            "device-system-data": {
+                "current-time": "2026-12-07T02:52:38+00:00",
+                "boot-time": "2026-12-03T13:13:43+00:00",
+                "software-version": "Cisco IOS Software [IOSXE], Catalyst L3 Switch Software (CAT9K_IOSXE), Version 17.15.1, RELEASE SOFTWARE (fc4)\nTechnical Support: http://www.cisco.com/techsupport\nCopyright (c) 1986-2024 by Cisco Systems, Inc.\nCompiled Sun 11-Aug-24 22:16 by mcpre",
+                "rommon-version": "IOS-XE ROMMON",
+                "last-reboot-reason": "Reload Command",
+                "reason-severity": "normal",
+                "unsaved-config": true,
+                "reload-history-support": [
+                    null
+                ],
+                "reload-history": {
+                    "rl-history": [
+                        {
+                            "reload-category": "rc-rld",
+                            "reload-desc": "Reload Command",
+                            "reload-time": "2026-12-03T13:14:13+00:00",
+                            "reload-severity": "normal",
+                            "sw-ver": "17.15.1",
+                            "ha-role": "ha-role-active",
+                            "crash-data-file": ""
+                        },
+                        {
+                            "reload-category": "rc-rld",
+                            "reload-desc": "Reload Command",
+                            "reload-time": "2026-11-30T12:07:30+00:00",
+                            "reload-severity": "normal",
+                            "sw-ver": "17.15.1",
+                            "ha-role": "ha-role-active",
+                            "crash-data-file": ""
+                        },
+                        {
+                            "reload-category": "rc-rld",
+                            "reload-desc": "Reload Command",
+                            "reload-time": "2026-10-31T14:04:12+00:00",
+                            "reload-severity": "normal",
+                            "sw-ver": "17.15.1",
+                            "ha-role": "ha-role-active",
+                            "crash-data-file": ""
+                        },
+                        {
+                            "reload-category": "rc-rld",
+                            "reload-desc": "Reload Command",
+                            "reload-time": "2025-02-24T16:07:12+00:00",
+                            "reload-severity": "normal",
+                            "sw-ver": "17.15.1",
+                            "ha-role": "ha-role-active",
+                            "crash-data-file": ""
+                        },
+                        {
+                            "reload-category": "rc-rld",
+                            "reload-desc": "Reload Command",
+                            "reload-time": "2025-02-24T14:54:06+00:00",
+                            "reload-severity": "normal",
+                            "sw-ver": "17.15.1",
+                            "ha-role": "ha-role-active",
+                            "crash-data-file": ""
+                        },
+                        {
+                            "reload-category": "rc-rld",
+                            "reload-desc": "Reload Command",
+                            "reload-time": "2025-01-20T20:26:26+00:00",
+                            "reload-severity": "normal",
+                            "sw-ver": "17.15.1",
+                            "ha-role": "ha-role-active",
+                            "crash-data-file": ""
+                        },
+                        {
+                            "reload-category": "rc-rld",
+                            "reload-desc": "Reload Command",
+                            "reload-time": "2025-01-20T16:23:48+00:00",
+                            "reload-severity": "normal",
+                            "sw-ver": "17.15.1",
+                            "ha-role": "ha-role-active",
+                            "crash-data-file": ""
+                        },
+                        {
+                            "reload-category": "rc-rld",
+                            "reload-desc": "Reload Command",
+                            "reload-time": "2025-01-15T20:52:24+00:00",
+                            "reload-severity": "normal",
+                            "sw-ver": "17.15.1",
+                            "ha-role": "ha-role-active",
+                            "crash-data-file": ""
+                        },
+                        {
+                            "reload-category": "rc-rld",
+                            "reload-desc": "Reload Command",
+                            "reload-time": "2025-01-15T19:48:45+00:00",
+                            "reload-severity": "normal",
+                            "sw-ver": "17.15.1",
+                            "ha-role": "ha-role-active",
+                            "crash-data-file": ""
+                        },
+                        {
+                            "reload-category": "rc-rld",
+                            "reload-desc": "Reload Command",
+                            "reload-time": "2025-01-07T18:58:56+00:00",
+                            "reload-severity": "normal",
+                            "sw-ver": "",
+                            "ha-role": "ha-role-unknown",
+                            "crash-data-file": ""
+                        }
+                    ],
+                    "fru-type": "device-hardware-fru-rp",
+                    "fru-id": 0
+                },
+                "mac-address": "00:50:56:bf:65:59"
+            }
+        }
+    }
+}
