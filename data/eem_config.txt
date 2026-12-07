@@ -1,0 +1,13 @@
+event manager applet LAB6_INTERFACE_DOWN
+ event syslog pattern "LINK-3-UPDOWN.*changed state to down"
+ action 1.0 syslog msg "LAB6: Interface down detected"
+
+DOCUMENTED FALLBACK:
+Guest Shell command was unavailable.
+The app-hosting process was not responding.
+The EEM applet uses a syslog notification
+instead of a direct HTTP POST.
+
+The applet configuration was verified.
+Live interface-down testing was not performed.
+Direct webhook delivery was not verified.

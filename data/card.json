@@ -1,0 +1,17 @@
+{
+    "success": true,
+    "deck_id": "tonc7ixx3zkj",
+    "cards": [
+        {
+            "code": "AS",
+            "image": "https://deckofcardsapi.com/static/img/AS.png",
+            "images": {
+                "svg": "https://deckofcardsapi.com/static/img/AS.svg",
+                "png": "https://deckofcardsapi.com/static/img/AS.png"
+            },
+            "value": "ACE",
+            "suit": "SPADES"
+        }
+    ],
+    "remaining": 51
+}

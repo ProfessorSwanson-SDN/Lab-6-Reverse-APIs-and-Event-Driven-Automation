@@ -26,3 +26,4 @@ slowapi==0.1.8
 
 # Optional: Enhanced logging and monitoring
 structlog==23.1.0
+ncclient==0.7.2

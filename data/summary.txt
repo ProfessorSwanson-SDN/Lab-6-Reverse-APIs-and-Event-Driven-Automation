@@ -1,0 +1,51 @@
+LAB 6 - Reverse APIs and Event-Driven Automation
+================================================
+
+1. Joke Endpoint
+Endpoint: POST /joke
+HTTP Status: 200
+Result: Successfully retrieved a joke from the API.
+Artifacts: joke.json, joke.txt
+
+2. Card Endpoint
+Endpoint: POST /card/draw
+HTTP Status: 200
+Result: Successfully drew a card from the deck API.
+Artifacts: card.json, card.txt
+
+3. Network Device Endpoint
+Endpoint: POST /device/command
+HTTP Status: 200
+Result: Successfully executed a Cisco IOS XE
+show version command using Netmiko.
+Artifact: device_cmd.txt
+
+4. RESTCONF Endpoint
+Endpoint: POST /restconf/system
+HTTP Status: 200
+Result: Successfully retrieved device system
+information using RESTCONF.
+Artifact: restconf_system.json
+
+5. NETCONF Endpoint
+Endpoint: POST /netconf/system
+HTTP Status: 200
+Result: Successfully retrieved device hardware
+and system information using NETCONF.
+Artifact: netconf_system.xml
+
+6. Cisco EEM Applet
+Applet: LAB6_INTERFACE_DOWN
+Result: Applet configured and verified.
+Trigger: Interface-down syslog event.
+Fallback: Local syslog notification because
+Guest Shell and app-hosting were unavailable
+through the commands tested.
+Direct HTTP POST delivery was not verified.
+Live interface-down testing was not performed.
+Artifacts: eem_config.txt, device_running_config.txt
+
+7. Final Test Results
+All five API endpoints returned HTTP 200
+using authenticated cURL POST requests.
+API endpoint testing: PASS (5/5).
