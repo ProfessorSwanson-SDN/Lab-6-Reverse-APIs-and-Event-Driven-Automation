@@ -1,0 +1,37 @@
+Lab 6 - Step 9: Cisco EEM Applet
+Device: CAT9k_AO
+Platform: Cisco IOS-XE
+Status: Documented fallback
+
+PROPOSED EEM CONFIGURATION (NOT APPLIED)
+
+event manager applet LAB6_INTERFACE_DOWN
+ event syslog pattern "LINK-3-UPDOWN:.*changed state to down"
+ action 1.0 syslog msg "LAB6 interface-down event detected"
+ action 2.0 cli command "enable"
+ action 3.0 cli command "guestshell run curl -sS --max-time 10 -X POST -H X-Webhook-Token:lab6-test-token https://WEBHOOK_HOST/interface/down"
+
+SANDBOX LIMITATIONS
+
+The following commands were attempted:
+
+show event manager version
+event manager ?
+show event manager ?
+
+The sandbox returned invalid input or unrecognized
+command errors. EEM functionality could not be configured
+on the available Cat9k sandbox.
+
+ALTERNATE METHOD
+
+An external syslog collector can monitor Cisco IOS-XE
+LINK-3-UPDOWN messages for interface-down events.
+
+When an interface-down event is detected, the collector
+can send an authenticated HTTP POST request to the
+FastAPI /interface/down endpoint using the
+X-Webhook-Token header.
+
+The proposed applet was not applied.
+End-to-end EEM webhook delivery was not verified.

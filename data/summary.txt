@@ -1,0 +1,127 @@
+LAB 6 – REVERSE APIs AND EVENT-DRIVEN AUTOMATION
+Student: Keian Mandley
+Date: December 9, 2026
+
+==================================================
+1. DAD JOKE API
+==================================================
+
+Endpoint: POST /joke
+
+Purpose:
+Retrieves a random joke from an external REST API and saves the response in JSON and plain-text formats.
+
+Artifacts:
+- data/joke.json
+- data/joke.txt
+
+Test Result: HTTP 200 – PASS
+
+==================================================
+2. DECK OF CARDS API
+==================================================
+
+Endpoint: POST /card/draw
+
+Purpose:
+Creates a shuffled deck of cards, draws a card, and returns information about the selected card.
+
+Artifacts:
+- data/card.json
+- data/card.txt
+
+Test Result: HTTP 200 – PASS
+
+==================================================
+3. NETWORK DEVICE COMMAND – NETMIKO
+==================================================
+
+Endpoint: POST /device/command
+
+Purpose:
+Connects to the Cisco Cat9k sandbox using SSH and executes an approved network command.
+
+Device: CAT9k_AO
+Protocol: SSH
+Port: 22
+Command: show version
+
+Artifact:
+- data/device_cmd.txt
+
+Test Result: HTTP 200 – PASS
+
+==================================================
+4. RESTCONF SYSTEM INFORMATION
+==================================================
+
+Endpoint: POST /restconf/system
+
+Purpose:
+Retrieves system hostname information from the Cisco IOS-XE sandbox using RESTCONF and saves the raw JSON response.
+
+Device: CAT9k_AO
+Protocol: HTTPS
+Port: 443
+Content-Type: application/yang-data+json
+
+Artifact:
+- data/restconf_system.json
+
+Test Result: HTTP 200 – PASS
+
+Note:
+SSL certificate verification was temporarily disabled for sandbox testing because the certificate issuer was not trusted by the development environment.
+
+==================================================
+5. NETCONF SYSTEM INFORMATION
+==================================================
+
+Endpoint: POST /netconf/system
+
+Purpose:
+Connects to the Cisco IOS-XE sandbox using NETCONF, retrieves system information through an RPC, and converts the XML response into a JSON summary.
+
+Device: CAT9k_AO
+Protocol: NETCONF over SSH
+Port: 830
+
+Artifact:
+- data/netconf_system.xml
+
+Test Result: HTTP 200 – PASS
+
+==================================================
+6. CISCO EEM APPLET
+==================================================
+
+Purpose:
+Detect interface-down events and send an authenticated webhook notification to the FastAPI application.
+
+The Cat9k sandbox did not recognize the EEM configuration commands. Therefore, the proposed EEM configuration and an alternate syslog-based method were documented.
+
+The EEM applet was not applied to the sandbox.
+
+Artifacts:
+- data/eem_config.txt
+- data/device_running_config.txt
+
+An interface flap was not performed because the sandbox is a shared environment.
+
+==================================================
+7. SECURITY AND LOGGING
+==================================================
+
+All five webhook endpoints use the X-Webhook-Token header for authentication. Application activities are recorded in logs/lab6.log.
+
+Endpoint testing results are recorded in data/test_results.txt.
+
+==================================================
+8. CONCLUSION
+==================================================
+
+This lab demonstrated reverse APIs, authenticated webhooks, external REST APIs, Netmiko, RESTCONF, NETCONF, and event-driven network automation.
+
+All five primary webhook endpoints returned HTTP 200 during testing. The Cisco EEM deployment limitation was documented along with an alternate implementation method.
+
+==================================================

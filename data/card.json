@@ -1,0 +1,17 @@
+{
+    "success": true,
+    "deck_id": "7hdpl6svjqrr",
+    "cards": [
+        {
+            "code": "3H",
+            "image": "https://deckofcardsapi.com/static/img/3H.png",
+            "images": {
+                "svg": "https://deckofcardsapi.com/static/img/3H.svg",
+                "png": "https://deckofcardsapi.com/static/img/3H.png"
+            },
+            "value": "3",
+            "suit": "HEARTS"
+        }
+    ],
+    "remaining": 51
+}

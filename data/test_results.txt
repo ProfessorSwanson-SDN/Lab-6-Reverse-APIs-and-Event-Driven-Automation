@@ -1,0 +1,8 @@
+Lab 6 - Endpoint Test Results
+Wed Dec  9 18:51:53 UTC 2026
+/joke | HTTP 200 | PASS
+/card/draw | HTTP 200 | PASS
+/device/command | HTTP 200 | PASS
+/restconf/system | HTTP 200 | PASS
+/netconf/system | HTTP 200 | PASS
+All five endpoint tests passed.

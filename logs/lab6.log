@@ -1,0 +1,124 @@
+[LAB6_START]
+[STEP 2] Dev Container Started
+PKG_OK: fastapi
+PKG_OK: uvicorn
+PKG_OK: requests
+PKG_OK: netmiko
+PKG_OK: ncclient
+PKG_OK: xmltodict
+2026-12-09T17:14:57.776285+00:00 [SERVER_STARTED]
+2026-12-09T17:16:56.970026+00:00 [SERVER_STARTED]
+2026-12-09T17:17:19.567924+00:00 [SECURITY_VALIDATION=FAIL]
+2026-12-09T17:17:30.009740+00:00 [SECURITY_VALIDATION=FAIL]
+2026-12-09T17:17:40.448320+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T17:17:40.450330+00:00 [WEBHOOK_RECEIVED=/test]
+2026-12-09T17:19:57.608599+00:00 [SERVER_STARTED]
+2026-12-09T17:20:05.088142+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T17:20:05.090888+00:00 [WEBHOOK_RECEIVED=/joke]
+2026-12-09T17:20:05.092766+00:00 [JOKE_API_CALLED]
+2026-12-09T17:20:07.653724+00:00 [RAW_SAVED=joke.json]
+2026-12-09T17:20:07.656682+00:00 [TEXT_SAVED=joke.txt]
+2026-12-09T17:22:24.834842+00:00 [SERVER_STARTED]
+2026-12-09T17:22:35.354268+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T17:22:35.365205+00:00 [WEBHOOK_RECEIVED=/card/draw]
+2026-12-09T17:22:35.373731+00:00 [CARD_API_CALLED]
+2026-12-09T17:22:39.188273+00:00 [RAW_SAVED=card.json]
+2026-12-09T17:22:39.191920+00:00 [TEXT_SAVED=card.txt]
+2026-12-09T17:36:27.064244+00:00 [SERVER_STARTED]
+2026-12-09T17:36:33.903064+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T17:36:33.907863+00:00 [WEBHOOK_RECEIVED=/device/command]
+2026-12-09T17:36:33.909535+00:00 [NETWORK_DEVICE_CALLED] {"host": "devnetsandboxiosxec8k.cisco.com", "command": "show version"}
+2026-12-09T17:36:36.299281+00:00 [NETWORK_DEVICE_ERROR] {"error_type": "NetmikoAuthenticationException", "error": "Authentication to device failed.\n\nCommon causes of this problem are:\n1. Invalid username and password\n2. Incorrect SSH-key file\n3. Connecting to the wrong device\n\nDevice settings: cisco_ios devnetsandboxiosxec8k.cisco.com:22\n\n\nAuthentication failed."}
+2026-12-09T17:47:39.351244+00:00 [SERVER_STARTED]
+2026-12-09T17:47:46.036295+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T17:47:46.040706+00:00 [WEBHOOK_RECEIVED=/device/command]
+2026-12-09T17:47:46.043637+00:00 [NETWORK_DEVICE_CALLED] {"host": "devnetsandboxiosxec8k.cisco.com", "command": "show version"}
+2026-12-09T17:47:48.433014+00:00 [NETWORK_DEVICE_ERROR] {"error_type": "NetmikoAuthenticationException", "error": "Authentication to device failed.\n\nCommon causes of this problem are:\n1. Invalid username and password\n2. Incorrect SSH-key file\n3. Connecting to the wrong device\n\nDevice settings: cisco_ios devnetsandboxiosxec8k.cisco.com:22\n\n\nAuthentication failed."}
+2026-12-09T17:52:42.895638+00:00 [SERVER_STARTED]
+2026-12-09T17:52:50.276935+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T17:52:50.279911+00:00 [WEBHOOK_RECEIVED=/device/command]
+2026-12-09T17:52:50.281988+00:00 [NETWORK_DEVICE_CALLED] {"host": "devnetsandboxiosxec9k.cisco.com", "command": "show version"}
+2026-12-09T17:52:52.778471+00:00 [NETWORK_DEVICE_ERROR] {"error_type": "NetmikoAuthenticationException", "error": "Authentication to device failed.\n\nCommon causes of this problem are:\n1. Invalid username and password\n2. Incorrect SSH-key file\n3. Connecting to the wrong device\n\nDevice settings: cisco_ios devnetsandboxiosxec9k.cisco.com:22\n\n\nAuthentication failed."}
+2026-12-09T17:53:30.318907+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T17:53:30.324437+00:00 [WEBHOOK_RECEIVED=/device/command]
+2026-12-09T17:53:30.327328+00:00 [NETWORK_DEVICE_CALLED] {"host": "devnetsandboxiosxec9k.cisco.com", "command": "show version"}
+2026-12-09T17:53:32.940508+00:00 [NETWORK_DEVICE_ERROR] {"error_type": "NetmikoAuthenticationException", "error": "Authentication to device failed.\n\nCommon causes of this problem are:\n1. Invalid username and password\n2. Incorrect SSH-key file\n3. Connecting to the wrong device\n\nDevice settings: cisco_ios devnetsandboxiosxec9k.cisco.com:22\n\n\nAuthentication failed."}
+2026-12-09T18:08:08.138622+00:00 [SERVER_STARTED]
+2026-12-09T18:08:19.137680+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:08:19.140882+00:00 [WEBHOOK_RECEIVED=/device/command]
+2026-12-09T18:08:19.144217+00:00 [NETWORK_DEVICE_CALLED] {"host": "devnetsandboxiosxec9k.cisco.com", "command": "show version"}
+2026-12-09T18:08:21.951056+00:00 [NETWORK_DEVICE_ERROR] {"error_type": "NetmikoAuthenticationException", "error": "Authentication to device failed.\n\nCommon causes of this problem are:\n1. Invalid username and password\n2. Incorrect SSH-key file\n3. Connecting to the wrong device\n\nDevice settings: cisco_ios devnetsandboxiosxec9k.cisco.com:22\n\n\nAuthentication failed."}
+2026-12-09T18:15:26.640459+00:00 [SERVER_STARTED]
+2026-12-09T18:16:50.834770+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:16:50.836819+00:00 [WEBHOOK_RECEIVED=/device/command]
+2026-12-09T18:16:50.838209+00:00 [NETWORK_DEVICE_CALLED] {"host": "devnetsandboxiosxec9k.cisco.com", "command": "show version"}
+2026-12-09T18:16:52.615378+00:00 [CONNECT_OK: NETMIKO]
+2026-12-09T18:16:53.457326+00:00 [RAW_SAVED=device_cmd.txt]
+2026-12-09T18:23:46.396607+00:00 [SERVER_STARTED]
+2026-12-09T18:23:53.832931+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:23:53.837355+00:00 [WEBHOOK_RECEIVED=/restconf/system]
+2026-12-09T18:23:53.839378+00:00 [RESTCONF_CALLED] {"host": "devnetsandboxiosxec9k.cisco.com", "url": "https://devnetsandboxiosxec9k.cisco.com:443/restconf/data/Cisco-IOS-XE-native:native/hostname"}
+2026-12-09T18:23:54.286628+00:00 [RAW_SAVED=restconf_system.json]
+2026-12-09T18:27:02.366845+00:00 [SERVER_STARTED]
+2026-12-09T18:27:09.127945+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:27:09.131865+00:00 [WEBHOOK_RECEIVED=/netconf/system]
+2026-12-09T18:27:09.134768+00:00 [NETCONF_CALLED] {"host": "devnetsandboxiosxec9k.cisco.com", "port": 830}
+2026-12-09T18:27:10.271302+00:00 [CONNECT_OK: NETCONF]
+2026-12-09T18:27:10.717437+00:00 [RAW_SAVED=netconf_system.xml]
+2026-12-09T18:35:06Z [EEM_CONFIG_SAVED] status=documented_fallback
+2026-12-09T18:45:43.153244+00:00 [CONFIG_BACKUP_SAVED]
+2026-12-09T18:48:33.266882+00:00 [SERVER_STARTED]
+2026-12-09T18:48:42.198487+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:48:42.200156+00:00 [WEBHOOK_RECEIVED=/interface/down]
+2026-12-09T18:48:42.201256+00:00 [INTERFACE_DOWN_EVENT]
+2026-12-09T18:50:29.836549+00:00 [SERVER_STARTED]
+2026-12-09T18:50:37.706376+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:50:37.709845+00:00 [WEBHOOK_RECEIVED=/joke]
+2026-12-09T18:50:37.714744+00:00 [JOKE_API_CALLED]
+2026-12-09T18:50:38.024008+00:00 [RAW_SAVED=joke.json]
+2026-12-09T18:50:38.026779+00:00 [TEXT_SAVED=joke.txt]
+2026-12-09T18:50:44.272636+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:50:44.277263+00:00 [WEBHOOK_RECEIVED=/card/draw]
+2026-12-09T18:50:44.280155+00:00 [CARD_API_CALLED]
+2026-12-09T18:50:44.999814+00:00 [RAW_SAVED=card.json]
+2026-12-09T18:50:45.004087+00:00 [TEXT_SAVED=card.txt]
+2026-12-09T18:50:50.534337+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:50:50.539894+00:00 [WEBHOOK_RECEIVED=/device/command]
+2026-12-09T18:50:50.542548+00:00 [NETWORK_DEVICE_CALLED] {"host": "devnetsandboxiosxec9k.cisco.com", "command": "show version"}
+2026-12-09T18:50:52.319120+00:00 [CONNECT_OK: NETMIKO]
+2026-12-09T18:50:53.029515+00:00 [RAW_SAVED=device_cmd.txt]
+2026-12-09T18:50:57.481417+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:50:57.485366+00:00 [WEBHOOK_RECEIVED=/restconf/system]
+2026-12-09T18:50:57.488114+00:00 [RESTCONF_CALLED] {"host": "devnetsandboxiosxec9k.cisco.com", "url": "https://devnetsandboxiosxec9k.cisco.com:443/restconf/data/Cisco-IOS-XE-native:native/hostname"}
+2026-12-09T18:50:58.212821+00:00 [RAW_SAVED=restconf_system.json]
+2026-12-09T18:51:04.021187+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:51:04.024685+00:00 [WEBHOOK_RECEIVED=/netconf/system]
+2026-12-09T18:51:04.026281+00:00 [NETCONF_CALLED] {"host": "devnetsandboxiosxec9k.cisco.com", "port": 830}
+2026-12-09T18:51:05.273266+00:00 [CONNECT_OK: NETCONF]
+2026-12-09T18:51:05.733774+00:00 [RAW_SAVED=netconf_system.xml]
+2026-12-09T18:51:53.577894+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:51:53.580496+00:00 [WEBHOOK_RECEIVED=/joke]
+2026-12-09T18:51:53.582526+00:00 [JOKE_API_CALLED]
+2026-12-09T18:51:53.732951+00:00 [RAW_SAVED=joke.json]
+2026-12-09T18:51:53.735431+00:00 [TEXT_SAVED=joke.txt]
+2026-12-09T18:51:53.750766+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:51:53.753001+00:00 [WEBHOOK_RECEIVED=/card/draw]
+2026-12-09T18:51:53.756321+00:00 [CARD_API_CALLED]
+2026-12-09T18:51:54.322376+00:00 [RAW_SAVED=card.json]
+2026-12-09T18:51:54.326219+00:00 [TEXT_SAVED=card.txt]
+2026-12-09T18:51:54.341121+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:51:54.344982+00:00 [WEBHOOK_RECEIVED=/device/command]
+2026-12-09T18:51:54.346101+00:00 [NETWORK_DEVICE_CALLED] {"host": "devnetsandboxiosxec9k.cisco.com", "command": "show version"}
+2026-12-09T18:51:56.252712+00:00 [CONNECT_OK: NETMIKO]
+2026-12-09T18:51:57.030872+00:00 [RAW_SAVED=device_cmd.txt]
+2026-12-09T18:51:57.042535+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:51:57.045119+00:00 [WEBHOOK_RECEIVED=/restconf/system]
+2026-12-09T18:51:57.046301+00:00 [RESTCONF_CALLED] {"host": "devnetsandboxiosxec9k.cisco.com", "url": "https://devnetsandboxiosxec9k.cisco.com:443/restconf/data/Cisco-IOS-XE-native:native/hostname"}
+2026-12-09T18:51:57.794956+00:00 [RAW_SAVED=restconf_system.json]
+2026-12-09T18:51:57.808716+00:00 [SECURITY_VALIDATION=OK]
+2026-12-09T18:51:57.812067+00:00 [WEBHOOK_RECEIVED=/netconf/system]
+2026-12-09T18:51:57.813217+00:00 [NETCONF_CALLED] {"host": "devnetsandboxiosxec9k.cisco.com", "port": 830}
+2026-12-09T18:51:59.689327+00:00 [CONNECT_OK: NETCONF]
+2026-12-09T18:52:00.032317+00:00 [RAW_SAVED=netconf_system.xml]
+2026-12-09T18:52:47Z [TESTING_COMPLETE]
+2026-12-09T18:54:15Z [LAB6_END]
